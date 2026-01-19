@@ -1,0 +1,19 @@
+{
+    "name": "rickson/cache",
+    "description": "Teste de cache",
+    "type": "project",
+    "authors": [
+        {
+            "name": "RickReisWD",
+            "email": "ricksonreis@webdanca.com"
+        }
+    ],
+    "require": {
+        "psr/simple-cache": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Cache\\": ""
+        }
+    }
+}
